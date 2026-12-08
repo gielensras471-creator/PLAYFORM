@@ -50,7 +50,15 @@ npm run build
 npm run test:e2e
 ```
 
-浏览器测试默认使用已安装的 Microsoft Edge，并在 4176 端口自动启动 Vite。也可通过 `PLAYFORM_BROWSER_CHANNEL` 指定已安装的 Chrome。生产构建输出到 `dist/`，路由使用 URL 片段，静态服务器不需要页面回退规则。部署地址待定。
+浏览器测试默认使用已安装的 Microsoft Edge，并在 4176 端口自动启动 Vite。也可通过 `PLAYFORM_BROWSER_CHANNEL` 指定已安装的 Chrome。
+
+## GitHub Pages 部署
+
+在线演示入口：[PLAYFORM](https://gielensras471-creator.github.io/PLAYFORM/)。
+
+仓库 **Settings → Pages → Source** 选择 **GitHub Actions**。推送到 `main` 会自动触发 **Deploy PLAYFORM to GitHub Pages**，也可在 **Actions** 页选择该工作流并用 **Run workflow** 手动运行。工作流在 Node.js 24 上安装锁定依赖、运行规则测试、构建并发布 `dist/`。
+
+生产构建使用 `/PLAYFORM/`，本地开发仍从根路径启动。Vue Router 使用哈希路由。线上试玩数据保存在访问者当前浏览器，和本地开发地址的存储各自独立。
 
 本地验收覆盖 8 项 Vitest 规则测试和 7 项 Edge 浏览器测试。详见[验收报告](docs/04_Acceptance/本地验收报告.md)。
 

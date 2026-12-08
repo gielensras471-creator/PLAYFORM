@@ -1,0 +1,35 @@
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 本地环境及日志
+.env
+.env.*
+!.env.example
+*.log
+
+# 依赖、构建产物和测试缓存（可按技术栈调整）
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.tmp
+*.swp
+*.bak
+*~
+
+# 本地凭据与证书
+.npmrc
+.netrc
+.credentials
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
